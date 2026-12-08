@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demo Notes App</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 520px; margin: 40px auto; padding: 0 16px; }
+    h1 { margin-bottom: 4px; }
+    #status { font-size: 13px; color: #666; margin-bottom: 20px; }
+    form { display: flex; gap: 8px; }
+    input { flex: 1; padding: 10px; font-size: 16px; }
+    button { padding: 10px 16px; font-size: 16px; cursor: pointer; }
+    li { padding: 10px 0; border-bottom: 1px solid #ddd; list-style: none; }
+    ul { padding: 0; }
+    .err { color: #b00020; }
+  </style>
+</head>
+<body>
+  <h1>Demo Notes App</h1>
+  <div id="status">Checking backend...</div>
+
+  <form id="form">
+    <input id="text" placeholder="Oru note ezhudhunga..." autocomplete="off" />
+    <button type="submit">Add</button>
+  </form>
+
+  <ul id="list"></ul>
+
+  <script src="app.js"></script>
+</body>
+</html>
